@@ -19,6 +19,7 @@ Objectives
 TODO
 * <todo: consider, first instance SHA data integrity verification and password storage tool>
 * <todo: consider, Ed25519 an EdDSA authentication and non repudiation tool,e.g. for use with ssh keys>
+* <todo: consider, two new repo's, Physics, Infrastrcutre, not sure if Infrastracture should be named Technology as per TOGAF, review UAF, UK Gov, viewpoints on same, Physics to contain content specifically but not exclusivly in regard to electromagnetism the substrate on which the digital world operates, move k8s content to Infrastructure repo, >
 
 DONE
 * <done: consider, intent to commit>
@@ -40,3 +41,19 @@ Post quantum cryptography - transition to circa 2030
 * ML-KEM
 * ...
 
+Gov - UK
+* National Cyber Action Plan, [WS](https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html), UK cyber security straetgy,  
+* Cyber security codes of practice, [WS](https://www.gov.uk/government/collections/cyber-security-codes-of-practice), good practice, 
+* Cyber security codes of practice - modular approach diagram, [WS](https://www.gov.uk/government/publications/cyber-security-codes-of-practice-modular-approach-diagram), diagram
+
+NCSC - UK
+* Cyber Essentials, [WS](https://www.ncsc.gov.uk/cyberessentials/overview), certification, business oriented, security competency, secure: systems, networks, ... 
+* Active Cyber Defence, [WS](https://www.ncsc.gov.uk/section/active-cyber-defence/early-warning), Notifications, Organisation IP Address targetting, NCSC emails of threats, 
+* Cyber Essentials Knowledge Hub, [WS](https://ce-knowledge-hub.iasme.co.uk/), 
+
+Security Concerns - UK Gove, Cyber Essentials, Five Controls
+* Firewalls and Routers, 
+* Security Updates, security update management
+* Secure Configuration
+* Access Controls
+* Malware Protection
