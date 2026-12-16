@@ -11,9 +11,12 @@ Obectives
 ## Status
 TODO
 * <todo: consider, file verification sha md5 gpg for operating system iso images >
+* <todo: consider, sha3 algo listing and gnu coreutils version supporting sha3 >
+
 
 DONE
 * <done: consider, intent to commit>
+* <done: consider, which are cryptographically secure, this landscape must be changing very quickly with AI assisted decryption algorithems, >
 
 ## Libs
 
@@ -24,7 +27,7 @@ DONE
 
 ### Ubuntu 24.04
 * See if the hashing utilities are present.
-* <todo: consider, which are cryptographically secure, this landscape must be changing very quickly with AI assisted decryption algorithems, >
+* sha3 preferred over sha2
 
 ```
 $ b2sum --version
@@ -58,6 +61,7 @@ Written by Kayvan Aghaiepour and David MacKenzie.
 
 # the unified interface for computing checksums
 # preferrd command, replacing standalone tools like sha256sum
+# use of digest arguments to --algorithm -a flags `cksum --algorithm=sha256`
 $ cksum --version
 cksum (GNU coreutils) 9.4
 Copyright (C) 2023 Free Software Foundation, Inc.
@@ -77,7 +81,8 @@ There is NO WARRANTY, to the extent permitted by law.
 
 Written by Ulrich Drepper, Scott Miller, and David Madore.
 
-
+# cryptogrphically secure, approved; yes, depricated; yes, usage; avoid
+# approved beyond 2030; no
 $ sha224sum --version
 sha224sum (GNU coreutils) 9.4
 Copyright (C) 2023 Free Software Foundation, Inc.
@@ -87,7 +92,8 @@ There is NO WARRANTY, to the extent permitted by law.
 
 Written by Ulrich Drepper, Scott Miller, and David Madore.
 
-# not cryptogrphically secure
+# cryptogrphically secure, approved; yes, depricated; no
+# approved beyond 2030; no
 $ sha256sum --version
 sha256sum (GNU coreutils) 9.4
 Copyright (C) 2023 Free Software Foundation, Inc.
@@ -97,6 +103,8 @@ There is NO WARRANTY, to the extent permitted by law.
 
 Written by Ulrich Drepper, Scott Miller, and David Madore.
 
+# cryptogrphically secure, approved; yes, depricated; no
+# approved beyond 2030; yes
 $ sha384sum --version
 sha384sum (GNU coreutils) 9.4
 Copyright (C) 2023 Free Software Foundation, Inc.
@@ -106,6 +114,8 @@ There is NO WARRANTY, to the extent permitted by law.
 
 Written by Ulrich Drepper, Scott Miller, and David Madore.
 
+# cryptogrphically secure, approved; yes, depricated; no
+# approved beyond 2030; yes
 $ sha512sum --version
 sha512sum (GNU coreutils) 9.4
 Copyright (C) 2023 Free Software Foundation, Inc.
@@ -149,7 +159,7 @@ Unix
 * cksum, [WP](https://en.wikipedia.org/wiki/Cksum), generate a checksum for a file or stream of data, cryptographically secure using sha-2 algorithem, `cksum --algorithm=sha2`
 * sha1sum [WP](https://en.wikipedia.org/wiki/Sha1sum), SHA-1, legacy interface, not cryptographically secure, 
 * sha224sum, SHA-2, cryptographic hash, 
-* sha256sum, SHA-2, cryptographic hash, go to
+* sha256sum, SHA-2, cryptographic hash, industry go to circa q4 2026 
 * sha384sum, SHA-2, cryptographic hash, 
 * sha512sum, SHA-2, cryptographic hash,
 * b2sum, BLAKE2, cryptographic hash, 
