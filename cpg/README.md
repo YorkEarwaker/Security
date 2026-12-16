@@ -36,6 +36,7 @@ There is NO WARRANTY, to the extent permitted by law.
 
 Written by Pádraig Brady and Samuel Neves.
 
+# not cryptogrphically secure
 $ md5sum --version
 md5sum (GNU coreutils) 9.4
 Copyright (C) 2023 Free Software Foundation, Inc.
@@ -45,6 +46,7 @@ There is NO WARRANTY, to the extent permitted by law.
 
 Written by Ulrich Drepper, Scott Miller, and David Madore.
 
+# not cryptogrphically secure
 $ sum --version
 sum (GNU coreutils) 9.4
 Copyright (C) 2023 Free Software Foundation, Inc.
@@ -54,6 +56,8 @@ There is NO WARRANTY, to the extent permitted by law.
 
 Written by Kayvan Aghaiepour and David MacKenzie.
 
+# the unified interface for computing checksums
+# preferrd command, replacing standalone tools like sha256sum
 $ cksum --version
 cksum (GNU coreutils) 9.4
 Copyright (C) 2023 Free Software Foundation, Inc.
@@ -63,6 +67,7 @@ There is NO WARRANTY, to the extent permitted by law.
 
 Written by Pádraig Brady and Q. Frank Xia.
 
+# not cryptogrphically secure
 $ sha1sum --version
 sha1sum (GNU coreutils) 9.4
 Copyright (C) 2023 Free Software Foundation, Inc.
@@ -71,6 +76,7 @@ This is free software: you are free to change and redistribute it.
 There is NO WARRANTY, to the extent permitted by law.
 
 Written by Ulrich Drepper, Scott Miller, and David Madore.
+
 
 $ sha224sum --version
 sha224sum (GNU coreutils) 9.4
@@ -81,6 +87,7 @@ There is NO WARRANTY, to the extent permitted by law.
 
 Written by Ulrich Drepper, Scott Miller, and David Madore.
 
+# not cryptogrphically secure
 $ sha256sum --version
 sha256sum (GNU coreutils) 9.4
 Copyright (C) 2023 Free Software Foundation, Inc.
@@ -250,7 +257,7 @@ Full documentation <https://www.gnu.org/software/coreutils/cksum>
 or available locally via: info '(coreutils) cksum invocation'
 ```
 
-## OpenSSL
+### OpenSSL
 Can be used for hashing e.g. `openssl dgst --sha256` <todo: consider, confirm use of dgst flag and options>
 
 Versions
